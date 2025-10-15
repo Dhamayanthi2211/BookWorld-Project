@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book World</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="navbar"><h1>Book World</h1></div>
+
+    <div class="container">
+      <div class="book-list">
+        <div class="book-container">
+          <h2>Rich Dad Poor Dad</h2>
+          <h5>Robert T. Kiyosaki</h5>
+          <p class="desc">
+            A personal finance and motivation classic that teaches the
+            difference between working for money and making money work for you.
+            It focuses on financial education, investing, and building wealth
+            through smart thinking.
+          </p>
+          <button class="delete-btn">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="popup-overlay"></div>
+
+    <button class="add-button" id="add-popup-button">+</button>
+
+    <div class="popup-box">
+      <h2>Add Book</h2>
+      <form>
+        <input type="text" placeholder="Book Title" id="book-title-input" />
+        <input type="text" placeholder="Book Author" id="book-author-input" />
+        <textarea
+          placeholder="Short Description"
+          id="book-description-input"
+        ></textarea>
+
+        <div class="popup-controls">
+          <button id="add-book" class="add-btn">ADD</button>
+          <button id="cancel-popup" class="cancel-btn" type="button">
+            CANCEL
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
